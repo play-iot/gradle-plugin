@@ -8,7 +8,7 @@ object PluginLibs {
         const val sonarQube = "3.3"
 
         const val nexusPublish = "1.3.0"
-        const val gradlePluginPublish = "1.2.0"
+        const val gradlePluginPublish = "1.3.1"
 
         const val jacocoLogger = "2.0.0"
         const val testLogger = "4.0.0"
