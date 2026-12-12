@@ -4,7 +4,7 @@ object PluginLibs {
 
     object Version {
 
-        const val jvm = "1.5.31"
+        const val jvm = "1.9.25"
         const val sonarQube = "3.3"
 
         const val nexusPublish = "1.3.0"
